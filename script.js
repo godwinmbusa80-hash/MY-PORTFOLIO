@@ -103,7 +103,7 @@ if (msg) {
 // ===== SOCIAL LINKS (bottom of every page) =====
 // Paste your full profile links between the quotes. Each link appears once filled in.
 const SOCIAL = {
-  TikTok: "https://www.tiktok.com/",
+  TikTok: "https://www.tiktok.com/@mbusagodwin743",
   Facebook: "https://www.facebook.com/",
   LinkedIn: "https://www.linkedin.com/",
 };
