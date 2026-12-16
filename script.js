@@ -104,8 +104,8 @@ if (msg) {
 // Paste your full profile links between the quotes. Each link appears once filled in.
 const SOCIAL = {
   TikTok: "https://www.tiktok.com/@mbusagodwin743",
-  Facebook: "https://www.facebook.com/",
-  LinkedIn: "https://www.linkedin.com/",
+  Facebook: "https://www.facebook.com/profile.php?id=61551090203184",
+  LinkedIn: "https://www.linkedin.com/in/mbusa-godwin-6977a2395/",
 };
 for (const [name, url] of Object.entries(SOCIAL)) {
   if (!url) continue;
