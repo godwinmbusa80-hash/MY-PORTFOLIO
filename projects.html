@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <!-- HEAD: page title, description, icon and stylesheet -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects | Mbusa Godwin</title>
+    <meta
+      name="description"
+      content="Mbusa Godwin, web developer for businesses, schools, churches and organisations in Uganda."
+    />
+    <link rel="icon" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <!-- HEADER: logo, menu links, dark mode and phone menu buttons -->
+    <header>
+      <div class="wrap">
+        <a class="logo" href="index.html">Godwin Builds<span>.</span></a>
+        <nav id="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html" class="on">Projects</a>
+          <a href="process.html">Process</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="tool" id="mode" type="button">Dark</button>
+        <button class="tool" id="menu" type="button" aria-controls="nav" aria-expanded="false">
+          Menu
+        </button>
+      </div>
+    </header>
+    <main>
+      <!-- BANNER: the large heading at the top of the page -->
+      <div class="hero small">
+        <div class="wrap">
+          <p class="label">Selected work</p>
+          <h1>Projects.</h1>
+          <p>Choose a project to learn more.</p>
+        </div>
+      </div>
+      <!-- CONTENT: the main part of this page -->
+      <section>
+        <div class="wrap">
+          <div class="filters">
+            <button type="button" class="tool on" data-filter="all">All</button
+            ><button type="button" class="tool" data-filter="school">Schools</button
+            ><button type="button" class="tool" data-filter="church">Churches</button
+            ><button type="button" class="tool" data-filter="learning">Learning</button
+            ><button type="button" class="tool" data-filter="music">Music</button>
+          </div>
+          <div class="grid">
+            <div class="card reveal" data-type="music">
+              <div class="thumb" aria-hidden="true"><i></i><i></i><i></i></div>
+              <h3>Nayeli Mummio</h3>
+              <p>
+                The official website of musician Nayeli Mummio, where listeners can find
+                music and organisers can book the artist.
+              </p>
+              <a href="nayeli-mummio.html">View project →</a>
+            </div>
+            <div class="card reveal" data-type="school">
+              <div class="thumb" aria-hidden="true"><i></i><i></i><i></i></div>
+              <h3>Dusek Child Care</h3>
+              <p>
+                A school website concept for presenting information and connecting with
+                parents.
+              </p>
+              <a href="dusek-child-care.html">View project →</a>
+            </div>
+            <div class="card reveal" data-type="church">
+              <div class="thumb" aria-hidden="true"><i></i><i></i><i></i></div>
+              <h3>Ibanda Catholic Church</h3>
+              <p>
+                A church website design for presenting information and community
+                activities.
+              </p>
+              <a href="ibanda-catholic-church.html">View project →</a>
+            </div>
+            <div class="card reveal" data-type="learning">
+              <div class="thumb" aria-hidden="true"><i></i><i></i><i></i></div>
+              <h3>Online Learning Platform</h3>
+              <p>A concept for organising and sharing educational materials.</p>
+              <a href="learning-platform.html">View project →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- FOOTER: copyright and quick links (social links are added by script.js) -->
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Godwin Builds · Uganda</span
+        ><span
+          ><a href="about.html">About</a><a href="services.html">Services</a
+          ><a href="projects.html">Projects</a><a href="contact.html">Contact</a></span
+        >
+      </div>
+    </footer>
+    <!-- BACK TO TOP button -->
+    <button class="tool" id="up" type="button">↑ Top</button>
+    <!-- JAVASCRIPT: menu, dark mode, animations and filters -->
+    <script src="script.js"></script>
+  </body>
+</html>

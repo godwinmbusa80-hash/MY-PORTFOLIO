@@ -1,555 +1,104 @@
- 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Professional web development services for businesses, schools, churches and organisations in Uganda.">
-
-    <title>MBUSA GODWIN | Web Developer</title>
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-</head>
-
-<body>
-
-    <!-- NAVIGATION -->
-    <header class="header">
-        <nav class="navbar container">
-
-            <a href="#home" class="logo">
-                <span class="logo-mark">G.</span>
-                <span>GODWIN<span class="logo-light">BUILDS</span></span>
-            </a>
-
-            <input type="checkbox" id="menu-toggle">
-            <label for="menu-toggle" class="menu-icon">☰</label>
-
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact" class="nav-contact">Let's Talk ↗</a></li>
-            </ul>
-
+  <!-- HEAD: page title, description, icon and stylesheet -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Web Developer in Uganda | Mbusa Godwin</title>
+    <meta
+      name="description"
+      content="Mbusa Godwin, web developer for businesses, schools, churches and organisations in Uganda."
+    />
+    <link rel="icon" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <!-- HEADER: logo, menu links, dark mode and phone menu buttons -->
+    <header>
+      <div class="wrap">
+        <a class="logo" href="index.html">Godwin Builds<span>.</span></a>
+        <nav id="nav">
+          <a href="index.html" class="on">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="process.html">Process</a>
+          <a href="contact.html">Contact</a>
         </nav>
+        <button class="tool" id="mode" type="button">Dark</button>
+        <button class="tool" id="menu" type="button" aria-controls="nav" aria-expanded="false">
+          Menu
+        </button>
+      </div>
     </header>
-
-
     <main>
-
-        <!-- HERO SECTION -->
-        <section class="hero" id="home">
-            <div class="container hero-grid">
-
-                <div class="hero-content">
-
-                    <p class="eyebrow">
-                        <span class="status-dot"></span>
-                        AVAILABLE FOR NEW PROJECTS
-                    </p>
-
-                    <h1>
-                        Building digital
-                        experiences that
-                        <span class="highlight">move businesses forward.</span>
-                    </h1>
-
-                    <p class="hero-description">
-                        I'm MBUSA GODWIN, a web developer creating
-                        modern, responsive and user-friendly websites
-                        for businesses, schools, churches and organisations.
-                    </p>
-
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">
-                            Explore My Work ↗
-                        </a>
-
-                        <a href="#contact" class="btn btn-outline">
-                            Work With Me
-                        </a>
-                    </div>
-
-                    <div class="hero-stats">
-                        <div>
-                            <h3>Web</h3>
-                            <p>Development</p>
-                        </div>
-
-                        <div>
-                            <h3>UI</h3>
-                            <p>Design</p>
-                        </div>
-
-                        <div>
-                            <h3>Uganda</h3>
-                            <p>Based</p>
-                        </div>
-                    </div>
-
-                </div>
-
-                <div class="hero-visual">
-
-                    <div class="visual-card">
-                        <div class="window-bar">
-                            <span></span>
-                            <span></span>
-                            <span></span>
-                            <p>godwin-builds.dev</p>
-                        </div>
-
-                        <div class="visual-content">
-                            <p class="visual-small">DIGITAL SOLUTIONS</p>
-                            <h2>Ideas into<br><span>reality.</span></h2>
-                            <div class="visual-line"></div>
-                            <p class="visual-text">
-                                Designing websites that make
-                                businesses stand out.
-                            </p>
-
-                            <div class="visual-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="floating-card floating-one">
-                        <span>✦</span> Creative solutions
-                    </div>
-
-                    <div class="floating-card floating-two">
-                        <span>✓</span> Responsive design
-                    </div>
-
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- ABOUT SECTION -->
-        <section class="section" id="about">
-            <div class="container about-grid">
-
-                <div class="section-heading">
-                    <p class="eyebrow">GET TO KNOW ME</p>
-                    <h2>Technology with a <span>purpose.</span></h2>
-                </div>
-
-                <div class="about-content">
-                    <p class="large-text">
-                        I believe every organisation deserves a
-                        strong digital presence.
-                    </p>
-
-                    <p>
-                        I am a self-driven web developer passionate
-                        about using technology to solve real-world
-                        problems. I design and develop websites that
-                        help organisations communicate, showcase
-                        their services and connect with their audiences.
-                    </p>
-
-                    <p>
-                        My current focus is front-end development
-                        using HTML, CSS and JavaScript, while
-                        continuously expanding my knowledge of
-                        modern web technologies.
-                    </p>
-
-                    <a href="#contact" class="text-link">
-                        Let's build something meaningful ↗
-                    </a>
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- SERVICES SECTION -->
-        <section class="section services-section" id="services">
-            <div class="container">
-
-                <div class="section-top">
-                    <div>
-                        <p class="eyebrow">WHAT I DO</p>
-                        <h2>Services I <span>offer.</span></h2>
-                    </div>
-
-                    <p class="section-intro">
-                        Practical digital solutions designed
-                        to help organisations grow and operate better.
-                    </p>
-                </div>
-
-                <div class="services-grid">
-
-                    <article class="service-card">
-                        <div class="service-icon">⌘</div>
-                        <h3>Business Websites</h3>
-                        <p>
-                            Professional websites that showcase
-                            your business, services, products
-                            and contact information.
-                        </p>
-                        <a href="#contact">Discuss a project ↗</a>
-                    </article>
-
-                    <article class="service-card">
-                        <div class="service-icon">▤</div>
-                        <h3>School Websites</h3>
-                        <p>
-                            Websites that help schools present
-                            their programmes, admissions,
-                            announcements and information.
-                        </p>
-                        <a href="#contact">Discuss a project ↗</a>
-                    </article>
-
-                    <article class="service-card">
-                        <div class="service-icon">✦</div>
-                        <h3>Church Websites</h3>
-                        <p>
-                            Digital platforms for sharing
-                            church information, events,
-                            ministries and announcements.
-                        </p>
-                        <a href="#contact">Discuss a project ↗</a>
-                    </article>
-
-                    <article class="service-card">
-                        <div class="service-icon">↗</div>
-                        <h3>Website Maintenance</h3>
-                        <p>
-                            Website updates, content changes,
-                            improvements and general
-                            maintenance support.
-                        </p>
-                        <a href="#contact">Discuss a project ↗</a>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-
-        <!-- PROJECTS SECTION -->
-        <section class="section" id="projects">
-            <div class="container">
-
-                <div class="section-top">
-                    <div>
-                        <p class="eyebrow">SELECTED WORK</p>
-                        <h2>Projects I've <span>worked on.</span></h2>
-                    </div>
-
-                    <p class="section-intro">
-                        A selection of my website development
-                        work and practical projects.
-                    </p>
-                </div>
-
-                <div class="projects-grid">
-
-                    <article class="project-card">
-                        <div class="project-image project-school">
-                            <span class="project-label">EDUCATION</span>
-                            <div class="mockup">
-                                <div class="mockup-top"></div>
-                                <div class="mockup-body">
-                                    <div></div>
-                                    <div></div>
-                                    <div></div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="project-info">
-                            <p class="project-type">SCHOOL WEBSITE</p>
-                            <h3>Dusek Child Care</h3>
-                            <p>
-                                A website concept for presenting
-                                school information and connecting
-                                with parents.
-                            </p>
-                            <div class="project-footer">
-                                <span>HTML · CSS · JavaScript</span>
-                                <a href="https://dusek-child-care.netlify.app/"
-                                   target="_blank" rel="noopener">
-                                    View project ↗
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-
-                    <article class="project-card">
-                        <div class="project-image project-church">
-                            <span class="project-label">COMMUNITY</span>
-                            <div class="church-symbol">✦</div>
-                            <h3>Faith & Community</h3>
-                        </div>
-
-                        <div class="project-info">
-                            <p class="project-type">CHURCH WEBSITE</p>
-                            <h3>Ibanda Catholic Church</h3>
-                            <p>
-                                A digital platform designed to
-                                present church information and
-                                community activities.
-                            </p>
-                            <div class="project-footer">
-                                <span>HTML · CSS</span>
-                                <a href="#" target="_blank" rel="noopener">
-                                    Add project link ↗
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-
-                    <article class="project-card">
-                        <div class="project-image project-learning">
-                            <span class="project-label">LEARNING</span>
-                            <div class="learning-symbol">EDU.</div>
-                            <h3>Learn. Grow. Succeed.</h3>
-                        </div>
-
-                        <div class="project-info">
-                            <p class="project-type">EDUCATION PLATFORM</p>
-                            <h3>Online Learning Platform</h3>
-                            <p>
-                                A learning platform concept
-                                designed to organise and provide
-                                access to educational materials.
-                            </p>
-                            <div class="project-footer">
-                                <span>HTML · CSS · JavaScript</span>
-                                <a href="#" target="_blank" rel="noopener">
-                                    Add project link ↗
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-
-        <!-- SKILLS SECTION -->
-        <section class="section skills-section">
-            <div class="container skills-grid">
-
-                <div>
-                    <p class="eyebrow">MY TOOLKIT</p>
-                    <h2>Skills & <span>technologies.</span></h2>
-
-                    <p class="skills-description">
-                        I use modern web technologies to create
-                        responsive and accessible digital experiences.
-                        I am continuously learning and improving
-                        my technical abilities.
-                    </p>
-                </div>
-
-                <div class="skills-list">
-
-                    <div class="skill-item">
-                        <div>
-                            <span>HTML5</span>
-                            <span>Structure & Accessibility</span>
-                        </div>
-                        <div class="skill-track">
-                            <div class="skill-fill html-fill"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div>
-                            <span>CSS3</span>
-                            <span>Responsive Design</span>
-                        </div>
-                        <div class="skill-track">
-                            <div class="skill-fill css-fill"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div>
-                            <span>JavaScript</span>
-                            <span>Interactive Websites</span>
-                        </div>
-                        <div class="skill-track">
-                            <div class="skill-fill js-fill"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div>
-                            <span>Git & GitHub</span>
-                            <span>Version Control</span>
-                        </div>
-                        <div class="skill-track">
-                            <div class="skill-fill git-fill"></div>
-                        </div>
-                    </div>
-
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- WORK PROCESS -->
-        <section class="section">
-            <div class="container">
-
-                <div class="section-heading centered">
-                    <p class="eyebrow">HOW I WORK</p>
-                    <h2>From idea to <span>launch.</span></h2>
-                    <p>
-                        A clear and organised approach to every project.
-                    </p>
-                </div>
-
-                <div class="process-grid">
-
-                    <div class="process-card">
-                        <span>01</span>
-                        <h3>Discovery</h3>
-                        <p>
-                            Understanding your organisation,
-                            goals and project requirements.
-                        </p>
-                    </div>
-
-                    <div class="process-card">
-                        <span>02</span>
-                        <h3>Design</h3>
-                        <p>
-                            Planning the layout, structure
-                            and appearance of your website.
-                        </p>
-                    </div>
-
-                    <div class="process-card">
-                        <span>03</span>
-                        <h3>Development</h3>
-                        <p>
-                            Turning the design into a
-                            functional and responsive website.
-                        </p>
-                    </div>
-
-                    <div class="process-card">
-                        <span>04</span>
-                        <h3>Launch</h3>
-                        <p>
-                            Testing, publishing and
-                            handing over the completed website.
-                        </p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-
-        <!-- CONTACT SECTION -->
-        <section class="contact-section" id="contact">
-            <div class="container contact-grid">
-
-                <div>
-                    <p class="eyebrow">LET'S WORK TOGETHER</p>
-                    <h2>Have a project in mind?</h2>
-
-                    <p class="contact-description">
-                        Whether you need a new website or want
-                        to improve an existing one, let's discuss
-                        how I can help.
-                    </p>
-
-                    <div class="contact-details">
-                        <p>✉ Email</p>
-                        <a href="mailto:YOUR_EMAIL@example.com">
-                            YOUR_EMAIL@example.com
-                        </a>
-
-                        <p>⌖ Location</p>
-                        <span>Uganda</span>
-                    </div>
-                </div>
-
-                <div class="contact-box">
-                    <h3>Start a conversation</h3>
-                    <p>Tell me a little about your project.</p>
-
-                    <form action="https://formsubmit.co/YOUR_EMAIL@example.com"
-                          method="POST">
-
-                        <input type="hidden" name="_subject"
-                               value="New Portfolio Enquiry">
-
-                        <input type="hidden" name="_captcha"
-                               value="true">
-
-                        <input type="hidden" name="_template"
-                               value="table">
-
-                        <label for="name">Your name</label>
-                        <input type="text" id="name" name="name"
-                               placeholder="Enter your name" required>
-
-                        <label for="email">Email address</label>
-                        <input type="email" id="email" name="email"
-                               placeholder="Enter your email" required>
-
-                        <label for="message">Project details</label>
-                        <textarea id="message" name="message"
-                                  rows="4"
-                                  placeholder="Tell me about your project..."
-                                  required></textarea>
-
-                        <button type="submit" class="btn btn-primary">
-                            Send Enquiry ↗
-                        </button>
-
-                    </form>
-                </div>
-
-            </div>
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container footer-content">
-
-            <a href="#home" class="logo">
-                <span class="logo-mark">G.</span>
-                <span>GODWIN<span class="logo-light">BUILDS</span></span>
-            </a>
-
-            <p>Building ideas into digital experiences.</p>
-
-            <p class="copyright">
-                © 2026 Godwin Builds. All rights reserved.
+      <!-- BANNER: the large heading at the top of the page -->
+      <div class="hero">
+        <div class="wrap split">
+          <div>
+            <p class="label">Mbusa Godwin · Web Developer</p>
+            <h1>Websites for <span id="typed">schools</span><br />in Uganda.</h1>
+            <p>
+              I design and build modern, mobile-friendly websites that help organisations
+              share their services and connect with their audiences.
             </p>
-
+            <a class="btn" href="contact.html">Start a project</a
+            ><a class="btn alt" href="projects.html">See my work</a>
+          </div>
+          <img
+            class="photo"
+            src="godwin.jpg"
+            width="900"
+            height="1125"
+            alt="Mbusa Godwin working on a laptop at his desk"
+          />
         </div>
+      </div>
+      <!-- CONTENT: the main part of this page -->
+      <section>
+        <div class="wrap">
+          <h2>Explore</h2>
+          <div class="grid">
+            <div class="card reveal">
+              <h3>About me</h3>
+              <p>Who I am and what I work with.</p>
+              <a href="about.html">Read more →</a>
+            </div>
+            <div class="card reveal">
+              <h3>Services</h3>
+              <p>What I can build for you.</p>
+              <a href="services.html">View services →</a>
+            </div>
+            <div class="card reveal">
+              <h3>Projects</h3>
+              <p>A selection of my work.</p>
+              <a href="projects.html">See projects →</a>
+            </div>
+            <div class="card reveal">
+              <h3>Process</h3>
+              <p>How we go from idea to launch.</p>
+              <a href="process.html">See steps →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- FOOTER: copyright and quick links (social links are added by script.js) -->
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Godwin Builds · Uganda</span
+        ><span
+          ><a href="about.html">About</a><a href="services.html">Services</a
+          ><a href="projects.html">Projects</a><a href="contact.html">Contact</a></span
+        >
+      </div>
     </footer>
-
-</body>
+    <!-- BACK TO TOP button -->
+    <button class="tool" id="up" type="button">↑ Top</button>
+    <!-- JAVASCRIPT: menu, dark mode, animations and filters -->
+    <script src="script.js"></script>
+  </body>
 </html>
